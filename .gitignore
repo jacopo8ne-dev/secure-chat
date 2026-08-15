@@ -1,0 +1,9 @@
+# Eseguibili compilati
+server
+client
+
+# File oggetto e temporanei
+*.o
+.DS_Store
+.idea/
+.vscode/
